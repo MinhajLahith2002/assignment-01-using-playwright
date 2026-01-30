@@ -1,0 +1,31 @@
+{
+  "name": "thanglish-tamil-playwright-tests",
+  "version": "1.0.0",
+  "description": "Playwright test automation for Thanglish to Tamil transliteration",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:positive": "playwright test --grep \"Positive Functional\"",
+    "test:negative": "playwright test --grep \"Negative Functional\"",
+    "test:ui-only": "playwright test --grep \"UI Test\"",
+    "generate-data": "node tests/test-data-generator.js",
+    "report": "playwright show-report",
+    "install-browsers": "npx playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "tamil",
+    "thanglish",
+    "transliteration",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0"
+  }
+}
